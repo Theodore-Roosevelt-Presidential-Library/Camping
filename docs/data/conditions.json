@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T18:49:46Z",
+ "built": "2026-12-02T01:05:51Z",
  "fire": {
   "danger": [
    {
@@ -147,12 +147,12 @@
     "kind": "county",
     "name": "Bowman",
     "declared": true,
-    "campfires_at": "Low",
+    "campfires_at": "High",
     "campfires_flag": true,
-    "camping_at": "Low",
+    "camping_at": "High",
     "index": 3,
     "expires": "2027-01-01T06:00:00Z",
-    "note": "Cities in Bowman County are not included in the County Burn Restriction"
+    "note": "Cities in Bowman County are included in the County Burn Restriction"
    },
    {
     "kind": "county",
@@ -333,7 +333,7 @@
     2,
     0,
     0,
-    1
+    2
    ],
    "past3": 0,
    "next3": 0
@@ -374,7 +374,7 @@
     3,
     0,
     0,
-    0
+    1
    ],
    "past3": 0,
    "next3": 0
