@@ -1,27 +1,27 @@
 {
- "built": "2026-12-03T07:00:37Z",
+ "built": "2026-12-03T12:54:09Z",
  "fire": {
   "danger": [
    {
     "county": "Billings",
-    "today": 1,
+    "today": 2,
     "days": [
-     2,
      1,
      1,
-     2,
+     1,
+     1,
      2,
      2
     ]
    },
    {
     "county": "Golden Valley",
-    "today": 1,
+    "today": 2,
     "days": [
-     2,
      1,
      1,
-     2,
+     1,
+     1,
      2,
      2
     ]
@@ -34,15 +34,15 @@
      1,
      1,
      1,
-     2,
+     1,
      2
     ]
    },
    {
     "county": "Slope",
-    "today": 3,
+    "today": 2,
     "days": [
-     3,
+     1,
      1,
      1,
      2,
@@ -57,8 +57,8 @@
      1,
      1,
      1,
-     2,
-     2,
+     1,
+     1,
      2
     ]
    },
@@ -69,16 +69,16 @@
      1,
      1,
      1,
-     2,
-     2,
+     1,
+     1,
      2
     ]
    },
    {
     "county": "Bowman",
-    "today": 3,
+    "today": 2,
     "days": [
-     3,
+     1,
      1,
      1,
      2,
@@ -117,7 +117,7 @@
     "campfires_at": "Very High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": null,
     "note": "Includes all cities in Golden Valley County (Beach, Golva and Sentinel Butte)"
    },
@@ -128,7 +128,7 @@
     "campfires_at": "High",
     "campfires_flag": false,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes the cities of Medora, Fryburg, and Fairfield."
    },
@@ -150,7 +150,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": "High",
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Cities in Bowman County are included in the County Burn Restriction"
    },
@@ -161,7 +161,7 @@
     "campfires_at": "Low",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes all cities in Slope County."
    },
@@ -172,7 +172,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -194,7 +194,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -216,7 +216,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -243,7 +243,7 @@
     "note": ""
    }
   ],
-  "published": "2026-12-02T04:15:00Z"
+  "published": "2026-12-03T04:15:00Z"
  },
  "orders": [
   {
@@ -299,9 +299,9 @@
   {
    "event": "Dense Fog Advisory",
    "severity": "Moderate",
-   "headline": "Dense Fog Advisory issued December 2 at 10:00PM CST until December 3 at 12:00PM CST by NWS Bismarck ND",
+   "headline": "Dense Fog Advisory issued December 3 at 6:00AM CST until December 3 at 12:00PM CST by NWS Bismarck ND",
    "ends": "2026-12-03T12:00:00-06:00",
-   "area": "Divide; Williams; Mountrail; McHenry; Pierce; McKenzie; Dunn; Mercer; Oliver; Sheridan; Wells; Foster; Burleigh; Kidder; Stutsman; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean"
+   "area": "Divide; Burke; Renville; Bottineau; Rolette; Williams; Mountrail; McHenry; Pierce; McKenzie; Dunn; Mercer; Oliver; Sheridan; Wells; Foster; Burleigh; Kidder; Stutsman; Emmons; Logan; La Moure; McIntosh; Dickey; Northwest Ward; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean; Western Morton; Eastern Morton; Eastern Sioux"
   }
  ],
  "rain": [
@@ -322,7 +322,7 @@
     0.0,
     0.0,
     0.0,
-    0.091,
+    0.098,
     0.0
    ],
    "snow": [
@@ -331,7 +331,7 @@
     0.0,
     0.0,
     0.0,
-    0.634,
+    0.413,
     0.0
    ],
    "chance": [
@@ -339,12 +339,12 @@
     2,
     0,
     0,
-    4,
-    39,
-    6
+    7,
+    54,
+    5
    ],
    "past3": 0,
-   "next3": 0.09
+   "next3": 0.1
   },
   {
    "place": "North Unit / Watford City",
@@ -363,7 +363,7 @@
     0.0,
     0.0,
     0.0,
-    0.11,
+    0.083,
     0.0
    ],
    "snow": [
@@ -372,7 +372,7 @@
     0.0,
     0.0,
     0.0,
-    0.744,
+    0.524,
     0.0
    ],
    "chance": [
@@ -380,12 +380,12 @@
     3,
     0,
     0,
-    2,
-    42,
-    1
+    1,
+    59,
+    2
    ],
    "past3": 0,
-   "next3": 0.11
+   "next3": 0.08
   },
   {
    "place": "Southern grassland (Amidon)",
@@ -404,7 +404,7 @@
     0.0,
     0.0,
     0.0,
-    0.087,
+    0.083,
     0.0
    ],
    "snow": [
@@ -413,7 +413,7 @@
     0.0,
     0.0,
     0.0,
-    0.606,
+    0.331,
     0.0
    ],
    "chance": [
@@ -421,12 +421,12 @@
     2,
     0,
     0,
-    6,
-    41,
-    7
+    17,
+    61,
+    8
    ],
    "past3": 0,
-   "next3": 0.09
+   "next3": 0.08
   }
  ],
  "flags": {
