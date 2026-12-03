@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T12:54:09Z",
+ "built": "2026-12-03T18:48:50Z",
  "fire": {
   "danger": [
    {
@@ -295,15 +295,7 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [
-  {
-   "event": "Dense Fog Advisory",
-   "severity": "Moderate",
-   "headline": "Dense Fog Advisory issued December 3 at 6:00AM CST until December 3 at 12:00PM CST by NWS Bismarck ND",
-   "ends": "2026-12-03T12:00:00-06:00",
-   "area": "Divide; Burke; Renville; Bottineau; Rolette; Williams; Mountrail; McHenry; Pierce; McKenzie; Dunn; Mercer; Oliver; Sheridan; Wells; Foster; Burleigh; Kidder; Stutsman; Emmons; Logan; La Moure; McIntosh; Dickey; Northwest Ward; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean; Western Morton; Eastern Morton; Eastern Sioux"
-  }
- ],
+ "weather": [],
  "rain": [
   {
    "place": "Medora",
@@ -322,7 +314,7 @@
     0.0,
     0.0,
     0.0,
-    0.098,
+    0.133,
     0.0
    ],
    "snow": [
@@ -331,7 +323,7 @@
     0.0,
     0.0,
     0.0,
-    0.413,
+    0.593,
     0.0
    ],
    "chance": [
@@ -339,12 +331,12 @@
     2,
     0,
     0,
-    7,
-    54,
-    5
+    6,
+    68,
+    9
    ],
    "past3": 0,
-   "next3": 0.1
+   "next3": 0.13
   },
   {
    "place": "North Unit / Watford City",
@@ -363,7 +355,7 @@
     0.0,
     0.0,
     0.0,
-    0.083,
+    0.08,
     0.0
    ],
    "snow": [
@@ -372,7 +364,7 @@
     0.0,
     0.0,
     0.0,
-    0.524,
+    0.0,
     0.0
    ],
    "chance": [
@@ -380,8 +372,8 @@
     3,
     0,
     0,
-    1,
-    59,
+    4,
+    51,
     2
    ],
    "past3": 0,
@@ -403,8 +395,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.083,
+    0.071,
+    0.149,
     0.0
    ],
    "snow": [
@@ -412,8 +404,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.331,
+    0.303,
+    0.971,
     0.0
    ],
    "chance": [
@@ -421,12 +413,12 @@
     2,
     0,
     0,
-    17,
-    61,
-    8
+    13,
+    72,
+    13
    ],
    "past3": 0,
-   "next3": 0.08
+   "next3": 0.22
   }
  ],
  "flags": {
