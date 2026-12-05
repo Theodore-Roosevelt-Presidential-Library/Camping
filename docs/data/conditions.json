@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T12:42:13Z",
+ "built": "2026-12-05T18:42:25Z",
  "fire": {
   "danger": [
    {
@@ -295,22 +295,7 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [
-  {
-   "event": "Special Weather Statement",
-   "severity": "Moderate",
-   "headline": "Special Weather Statement issued December 5 at 5:53AM CST by NWS Bismarck ND",
-   "ends": "2026-12-05T08:00:00-06:00",
-   "area": "Divide; Burke; Renville; Williams; Mountrail; McKenzie; Dunn; Mercer; Oliver; Northwest Ward; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean; Western Morton; Eastern Morton"
-  },
-  {
-   "event": "Winter Weather Advisory",
-   "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 5 at 5:44AM CST until December 5 at 12:00PM CST by NWS Bismarck ND",
-   "ends": "2026-12-05T12:00:00-06:00",
-   "area": "Oliver; Stark; Burleigh; Kidder; Slope; Hettinger; Grant; Bowman; Adams; Emmons; Logan; McIntosh; Western Morton; Eastern Morton; Western Sioux; Eastern Sioux"
-  }
- ],
+ "weather": [],
  "rain": [
   {
    "place": "Medora",
@@ -327,7 +312,7 @@
     0.0,
     0.0,
     0.0,
-    0.016,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -336,7 +321,7 @@
     0.0,
     0.0,
     0.0,
-    0.11,
+    0.0,
     0.0,
     0.0,
     0.0
@@ -345,10 +330,10 @@
     0,
     0,
     1,
-    25,
+    24,
     0,
     0,
-    1
+    0
    ],
    "past3": 0,
    "next3": 0
@@ -386,7 +371,7 @@
     0,
     0,
     0,
-    46,
+    25,
     0,
     0,
     0
@@ -409,7 +394,7 @@
     0.0,
     0.0,
     0.0,
-    0.047,
+    0.016,
     0.0,
     0.0,
     0.0
@@ -418,7 +403,7 @@
     0.0,
     0.0,
     0.0,
-    0.331,
+    0.11,
     0.0,
     0.0,
     0.0
@@ -430,7 +415,7 @@
     48,
     0,
     0,
-    1
+    0
    ],
    "past3": 0,
    "next3": 0
