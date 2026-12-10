@@ -1,38 +1,38 @@
 {
- "built": "2026-12-10T12:50:10Z",
+ "built": "2026-12-10T18:46:01Z",
  "fire": {
   "danger": [
    {
     "county": "Billings",
-    "today": 1,
+    "today": 2,
     "days": [
      2,
      2,
      2,
-     2,
+     1,
      1,
      1
     ]
    },
    {
     "county": "Golden Valley",
-    "today": 1,
+    "today": 2,
     "days": [
      2,
      2,
      2,
-     2,
+     1,
      1,
      1
     ]
    },
    {
     "county": "McKenzie",
-    "today": 1,
+    "today": 2,
     "days": [
      2,
      2,
-     1,
+     2,
      1,
      1,
      1
@@ -40,11 +40,11 @@
    },
    {
     "county": "Slope",
-    "today": 1,
+    "today": 3,
     "days": [
+     3,
      2,
      2,
-     1,
      1,
      1,
      1
@@ -52,33 +52,33 @@
    },
    {
     "county": "Stark",
-    "today": 1,
+    "today": 2,
     "days": [
      2,
      2,
      2,
-     2,
+     1,
      1,
      1
     ]
    },
    {
     "county": "Dunn",
-    "today": 1,
+    "today": 2,
     "days": [
      2,
      2,
      2,
-     2,
+     1,
      1,
      1
     ]
    },
    {
     "county": "Bowman",
-    "today": 1,
+    "today": 2,
     "days": [
-     1,
+     2,
      1,
      1,
      1,
@@ -95,7 +95,7 @@
     "campfires_at": "Low",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "This declaration includes all of McKenzie County."
    },
@@ -106,7 +106,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes: Dodge, Halliday, Dunn Center, & Killdeer\r\nKilldeer also has additional ordinance"
    },
@@ -117,7 +117,7 @@
     "campfires_at": "Very High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": null,
     "note": "Includes all cities in Golden Valley County (Beach, Golva and Sentinel Butte)"
    },
@@ -128,7 +128,7 @@
     "campfires_at": "High",
     "campfires_flag": false,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes the cities of Medora, Fryburg, and Fairfield."
    },
@@ -139,7 +139,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": "Extreme",
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Burn restriction includes all incorporated cities within Stark County. City of Dickinson Residents - please refer to the information at www.dickinsonfire.com for specific ordinances enacted within the City of Dickinson limits."
    },
@@ -150,7 +150,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": "High",
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Cities in Bowman County are included in the County Burn Restriction"
    },
@@ -161,7 +161,7 @@
     "campfires_at": "Low",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes all cities in Slope County."
    },
@@ -172,7 +172,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -183,7 +183,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -194,7 +194,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -205,7 +205,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -216,7 +216,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -227,7 +227,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -238,12 +238,12 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    }
   ],
-  "published": "2026-12-09T04:15:00Z"
+  "published": "2026-12-10T04:15:00Z"
  },
  "orders": [
   {
@@ -314,7 +314,7 @@
     0.0,
     0.0,
     0.0,
-    0.047,
+    0.044,
     0.0
    ],
    "snow": [
@@ -323,7 +323,7 @@
     0.0,
     0.0,
     0.0,
-    0.331,
+    0.31,
     0.0
    ],
    "chance": [
@@ -332,11 +332,11 @@
     51,
     0,
     3,
-    13,
-    6
+    10,
+    4
    ],
    "past3": 0,
-   "next3": 0.05
+   "next3": 0.04
   },
   {
    "place": "North Unit / Watford City",
@@ -355,7 +355,7 @@
     0.0,
     0.0,
     0.0,
-    0.114,
+    0.067,
     0.0
    ],
    "snow": [
@@ -364,7 +364,7 @@
     0.0,
     0.0,
     0.0,
-    0.744,
+    0.441,
     0.0
    ],
    "chance": [
@@ -373,11 +373,11 @@
     13,
     0,
     2,
-    17,
-    4
+    13,
+    3
    ],
    "past3": 0,
-   "next3": 0.11
+   "next3": 0.07
   },
   {
    "place": "Southern grassland (Amidon)",
@@ -396,7 +396,7 @@
     0.0,
     0.0,
     0.0,
-    0.035,
+    0.034,
     0.0
    ],
    "snow": [
@@ -405,7 +405,7 @@
     0.0,
     0.0,
     0.0,
-    0.22,
+    0.241,
     0.0
    ],
    "chance": [
@@ -415,10 +415,10 @@
     0,
     3,
     9,
-    6
+    3
    ],
    "past3": 0,
-   "next3": 0.04
+   "next3": 0.03
   }
  ],
  "flags": {
