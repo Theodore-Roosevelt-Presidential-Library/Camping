@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T06:51:24Z",
+ "built": "2026-12-12T12:45:43Z",
  "fire": {
   "danger": [
    {
@@ -299,63 +299,22 @@
   {
    "event": "Wind Advisory",
    "severity": "Moderate",
-   "headline": "Wind Advisory issued December 11 at 8:20PM CST until December 13 at 12:00AM CST by NWS Bismarck ND",
+   "headline": "Wind Advisory issued December 12 at 6:10AM CST until December 13 at 12:00AM CST by NWS Bismarck ND",
    "ends": "2026-12-13T00:00:00-06:00",
-   "area": "Divide; Burke; Williams; Mountrail; McKenzie; Dunn; Mercer; Oliver; Golden Valley; Billings; Stark; Slope; Hettinger; Grant; Bowman; Adams; Western McLean; Western Morton; Eastern Morton; Western Sioux; Eastern Sioux"
+   "area": "Divide; Burke; Renville; Bottineau; Rolette; Williams; Mountrail; McHenry; Pierce; McKenzie; Dunn; Mercer; Oliver; Sheridan; Wells; Foster; Golden Valley; Billings; Stark; Burleigh; Kidder; Stutsman; Slope; Hettinger; Grant; Bowman; Adams; Emmons; Logan; La Moure; McIntosh; Dickey; Northwest Ward; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean; Western Morton; Eastern Morton; Western Sioux; Eastern Sioux"
   }
  ],
  "rain": [
   {
    "place": "Medora",
    "dates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
-   ],
-   "precip": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "snow": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "chance": [
-    0,
-    51,
-    0,
-    1,
-    14,
-    10,
-    6
-   ],
-   "past3": 0,
-   "next3": 0
-  },
-  {
-   "place": "North Unit / Watford City",
-   "dates": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "precip": [
     0.0,
@@ -364,7 +323,7 @@
     0.0,
     0.016,
     0.0,
-    0.004
+    0.0
    ],
    "snow": [
     0.0,
@@ -373,36 +332,36 @@
     0.0,
     0.11,
     0.0,
-    0.028
+    0.0
    ],
    "chance": [
+    51,
     0,
-    13,
-    0,
-    0,
-    25,
     1,
-    14
+    9,
+    9,
+    5,
+    13
    ],
    "past3": 0,
    "next3": 0.02
   },
   {
-   "place": "Southern grassland (Amidon)",
+   "place": "North Unit / Watford City",
    "dates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "precip": [
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.047,
     0.0,
     0.0,
     0.0
@@ -411,22 +370,63 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.331,
     0.0,
     0.0,
     0.0
    ],
    "chance": [
+    13,
     0,
-    32,
     0,
-    1,
-    16,
-    17,
-    8
+    21,
+    0,
+    3,
+    16
    ],
    "past3": 0,
    "next3": 0
+  },
+  {
+   "place": "Southern grassland (Amidon)",
+   "dates": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "precip": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.031,
+    0.0,
+    0.0
+   ],
+   "snow": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.22,
+    0.0,
+    0.0
+   ],
+   "chance": [
+    32,
+    0,
+    1,
+    9,
+    18,
+    9,
+    13
+   ],
+   "past3": 0,
+   "next3": 0.03
   }
  ],
  "flags": {
