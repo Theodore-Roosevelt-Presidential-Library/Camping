@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T12:49:17Z",
+ "built": "2026-12-15T18:46:59Z",
  "fire": {
   "danger": [
    {
@@ -117,7 +117,7 @@
     "campfires_at": "Very High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": null,
     "note": "Includes all cities in Golden Valley County (Beach, Golva and Sentinel Butte)"
    },
@@ -128,7 +128,7 @@
     "campfires_at": "High",
     "campfires_flag": false,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes the cities of Medora, Fryburg, and Fairfield."
    },
@@ -150,7 +150,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": "High",
-    "index": 1,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Cities in Bowman County are included in the County Burn Restriction"
    },
@@ -161,7 +161,7 @@
     "campfires_at": "Low",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Includes all cities in Slope County."
    },
@@ -172,7 +172,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -194,7 +194,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -216,7 +216,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 1,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -313,7 +313,7 @@
     0.0,
     0.0,
     0.0,
-    0.114,
+    0.0,
     0.0,
     0.0
    ],
@@ -322,7 +322,7 @@
     0.0,
     0.0,
     0.0,
-    0.799,
+    0.0,
     0.0,
     0.0
    ],
@@ -330,13 +330,13 @@
     11,
     0,
     0,
-    13,
-    43,
-    2,
-    1
+    11,
+    6,
+    0,
+    2
    ],
    "past3": 0,
-   "next3": 0.11
+   "next3": 0
   },
   {
    "place": "North Unit / Watford City",
@@ -371,10 +371,10 @@
     20,
     0,
     0,
-    6,
-    8,
+    3,
+    4,
     0,
-    2
+    3
    ],
    "past3": 0,
    "next3": 0
@@ -394,8 +394,8 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.075,
+    0.016,
+    0.031,
     0.0,
     0.0
    ],
@@ -404,7 +404,7 @@
     0.0,
     0.0,
     0.0,
-    0.469,
+    0.11,
     0.0,
     0.0
    ],
@@ -412,13 +412,13 @@
     6,
     0,
     0,
-    11,
-    18,
-    2,
-    1
+    8,
+    5,
+    1,
+    2
    ],
    "past3": 0,
-   "next3": 0.07
+   "next3": 0.03
   }
  ],
  "flags": {
