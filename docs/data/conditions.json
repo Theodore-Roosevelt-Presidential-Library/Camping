@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T06:43:59Z",
+ "built": "2026-12-17T12:42:15Z",
  "fire": {
   "danger": [
    {
@@ -8,7 +8,7 @@
     "days": [
      2,
      2,
-     1,
+     2,
      2,
      1,
      1
@@ -20,7 +20,7 @@
     "days": [
      2,
      2,
-     1,
+     2,
      2,
      1,
      1
@@ -30,8 +30,8 @@
     "county": "McKenzie",
     "today": 1,
     "days": [
-     1,
      2,
+     1,
      1,
      1,
      1,
@@ -46,13 +46,13 @@
      3,
      3,
      3,
-     3,
-     1
+     2,
+     2
     ]
    },
    {
     "county": "Stark",
-    "today": 2,
+    "today": 1,
     "days": [
      2,
      2,
@@ -66,8 +66,8 @@
     "county": "Dunn",
     "today": 1,
     "days": [
-     1,
      2,
+     1,
      1,
      1,
      1,
@@ -76,14 +76,14 @@
    },
    {
     "county": "Bowman",
-    "today": 2,
+    "today": 3,
     "days": [
      3,
      3,
      3,
      3,
-     3,
-     1
+     2,
+     2
     ]
    }
   ],
@@ -139,7 +139,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": "Extreme",
-    "index": 2,
+    "index": 1,
     "expires": "2027-01-01T06:00:00Z",
     "note": "Burn restriction includes all incorporated cities within Stark County. City of Dickinson Residents - please refer to the information at www.dickinsonfire.com for specific ordinances enacted within the City of Dickinson limits."
    },
@@ -150,7 +150,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": "High",
-    "index": 2,
+    "index": 3,
     "expires": null,
     "note": "Cities in Bowman County are included in the County Burn Restriction"
    },
@@ -194,7 +194,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 2,
+    "index": 3,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -205,7 +205,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 2,
+    "index": 1,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -243,7 +243,7 @@
     "note": ""
    }
   ],
-  "published": "2026-12-16T04:15:00Z"
+  "published": "2026-12-17T04:15:00Z"
  },
  "orders": [
   {
@@ -300,13 +300,13 @@
   {
    "place": "Medora",
    "dates": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "precip": [
     0.0,
@@ -314,7 +314,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.008,
     0.0
    ],
    "snow": [
@@ -328,26 +328,26 @@
    ],
    "chance": [
     0,
-    0,
     15,
     6,
-    0,
+    2,
     1,
-    10
+    29,
+    7
    ],
    "past3": 0,
-   "next3": 0
+   "next3": 0.01
   },
   {
    "place": "North Unit / Watford City",
    "dates": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "precip": [
     0.0,
@@ -356,7 +356,7 @@
     0.0,
     0.0,
     0.0,
-    0.004
+    0.008
    ],
    "snow": [
     0.0,
@@ -365,30 +365,30 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.028
    ],
    "chance": [
     0,
-    0,
     2,
     3,
-    0,
-    7,
-    16
+    3,
+    5,
+    35,
+    17
    ],
    "past3": 0,
-   "next3": 0.0
+   "next3": 0.01
   },
   {
    "place": "Southern grassland (Amidon)",
    "dates": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "precip": [
     0.0,
@@ -397,7 +397,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.016
    ],
    "snow": [
     0.0,
@@ -406,19 +406,19 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.055
    ],
    "chance": [
     0,
-    0,
     15,
     6,
-    0,
-    0,
-    18
+    1,
+    1,
+    23,
+    8
    ],
    "past3": 0,
-   "next3": 0
+   "next3": 0.02
   }
  ],
  "flags": {
