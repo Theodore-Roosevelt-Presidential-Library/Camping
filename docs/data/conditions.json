@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T12:42:15Z",
+ "built": "2026-12-17T18:42:25Z",
  "fire": {
   "danger": [
    {
@@ -108,7 +108,7 @@
     "camping_at": null,
     "index": 1,
     "expires": null,
-    "note": "Includes: Dodge, Halliday, Dunn Center, & Killdeer\r\nKilldeer also has additional ordinance"
+    "note": "Includes: Dodge, Halliday, Dunn Center, & Killdeer\nKilldeer also has additional ordinance"
    },
    {
     "kind": "county",
@@ -296,6 +296,9 @@
   }
  ],
  "weather": [],
+ "stale": [
+  "rain"
+ ],
  "rain": [
   {
    "place": "Medora",
