@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T00:49:51Z",
+ "built": "2026-12-23T06:44:59Z",
  "fire": {
   "danger": [
    {
@@ -298,22 +298,7 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [
-  {
-   "event": "Wind Advisory",
-   "severity": "Moderate",
-   "headline": "Wind Advisory issued December 22 at 3:34PM CST until December 22 at 9:00PM CST by NWS Bismarck ND",
-   "ends": "2026-12-22T21:00:00-06:00",
-   "area": "Divide; Burke; Williams; Mountrail; McKenzie; Dunn; Golden Valley; Billings"
-  },
-  {
-   "event": "Wind Advisory",
-   "severity": "Moderate",
-   "headline": "Wind Advisory issued December 22 at 3:34PM CST until December 22 at 9:00PM CST by NWS Bismarck ND",
-   "ends": "2026-12-22T21:00:00-06:00",
-   "area": "Stark; Slope; Hettinger; Bowman; Adams"
-  }
- ],
+ "weather": [],
  "rain": [
   {
    "place": "Medora",
@@ -348,10 +333,10 @@
     3,
     3,
     2,
-    5,
+    4,
     1,
     0,
-    3
+    1
    ],
    "past3": 0,
    "next3": 0
@@ -389,9 +374,9 @@
     3,
     7,
     3,
-    6,
-    3,
-    1,
+    5,
+    2,
+    0,
     2
    ],
    "past3": 0,
@@ -430,10 +415,10 @@
     7,
     3,
     2,
-    4,
+    3,
     0,
     0,
-    2
+    1
    ],
    "past3": 0,
    "next3": 0
