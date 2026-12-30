@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T18:42:06Z",
+ "built": "2026-12-30T00:50:18Z",
  "fire": {
   "danger": [
    {
@@ -140,7 +140,7 @@
     "campfires_flag": true,
     "camping_at": "Extreme",
     "index": 3,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": "2027-12-30T06:00:00Z",
     "note": "Burn restriction includes all incorporated cities within Stark County. City of Dickinson Residents - please refer to the information at www.dickinsonfire.com for specific ordinances enacted within the City of Dickinson limits."
    },
    {
@@ -335,7 +335,7 @@
     0,
     0,
     0,
-    6,
+    1,
     2
    ],
    "past3": 0,
@@ -376,7 +376,7 @@
     0,
     0,
     0,
-    5,
+    3,
     2
    ],
    "past3": 0,
@@ -417,7 +417,7 @@
     0,
     0,
     0,
-    2,
+    1,
     1
    ],
    "past3": 0,
