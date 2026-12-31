@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T06:46:37Z",
+ "built": "2026-12-31T12:42:07Z",
  "fire": {
   "danger": [
    {
@@ -7,7 +7,7 @@
     "today": 3,
     "days": [
      3,
-     3,
+     1,
      1,
      1,
      1,
@@ -19,7 +19,7 @@
     "today": 3,
     "days": [
      3,
-     3,
+     1,
      1,
      1,
      1,
@@ -28,10 +28,10 @@
    },
    {
     "county": "McKenzie",
-    "today": 3,
+    "today": 2,
     "days": [
      2,
-     2,
+     1,
      1,
      1,
      1,
@@ -43,7 +43,7 @@
     "today": 3,
     "days": [
      3,
-     3,
+     1,
      1,
      1,
      1,
@@ -54,7 +54,7 @@
     "county": "Stark",
     "today": 3,
     "days": [
-     3,
+     2,
      1,
      1,
      1,
@@ -64,9 +64,9 @@
    },
    {
     "county": "Dunn",
-    "today": 3,
+    "today": 2,
     "days": [
-     2,
+     1,
      1,
      1,
      1,
@@ -79,11 +79,11 @@
     "today": 3,
     "days": [
      3,
-     3,
      1,
      1,
      1,
-     1
+     2,
+     2
     ]
    }
   ],
@@ -95,7 +95,7 @@
     "campfires_at": "Low",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": null,
     "note": "This declaration includes all of McKenzie County."
    },
@@ -106,7 +106,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": null,
     "note": "Includes: Dodge, Halliday, Dunn Center, & Killdeer\nKilldeer also has additional ordinance"
    },
@@ -183,7 +183,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -227,7 +227,7 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    },
@@ -238,12 +238,12 @@
     "campfires_at": "High",
     "campfires_flag": true,
     "camping_at": null,
-    "index": 3,
+    "index": 2,
     "expires": "2027-01-01T06:00:00Z",
     "note": ""
    }
   ],
-  "published": "2026-12-30T04:15:00Z"
+  "published": "2026-12-31T04:15:00Z"
  },
  "stale": [
   "orders"
@@ -298,18 +298,26 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [],
+ "weather": [
+  {
+   "event": "Special Weather Statement",
+   "severity": "Moderate",
+   "headline": "Special Weather Statement issued December 31 at 6:20AM CST by NWS Bismarck ND",
+   "ends": "2026-12-31T09:15:00-06:00",
+   "area": "Dunn; Stark; Hettinger; Adams"
+  }
+ ],
  "rain": [
   {
    "place": "Medora",
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "precip": [
     0.0,
@@ -318,7 +326,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.323
    ],
    "snow": [
     0.0,
@@ -327,30 +335,30 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    2.067
    ],
    "chance": [
-    1,
     0,
     0,
     0,
     0,
     2,
-    2
+    0,
+    63
    ],
    "past3": 0,
-   "next3": 0
+   "next3": 0.32
   },
   {
    "place": "North Unit / Watford City",
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "precip": [
     0.0,
@@ -359,7 +367,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.315
    ],
    "snow": [
     0.0,
@@ -368,30 +376,30 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    1.681
    ],
    "chance": [
     0,
     0,
     0,
     0,
-    1,
-    2,
-    2
+    5,
+    0,
+    66
    ],
    "past3": 0,
-   "next3": 0
+   "next3": 0.32
   },
   {
    "place": "Southern grassland (Amidon)",
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
    ],
    "precip": [
     0.0,
@@ -400,7 +408,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.335
    ],
    "snow": [
     0.0,
@@ -409,19 +417,19 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    2.039
    ],
    "chance": [
-    2,
     0,
     0,
     0,
     0,
     2,
-    1
+    0,
+    64
    ],
    "past3": 0,
-   "next3": 0
+   "next3": 0.34
   }
  ],
  "flags": {
