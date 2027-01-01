@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T00:53:10Z",
+ "built": "2027-01-01T06:46:11Z",
  "fire": {
   "danger": [
    {
@@ -298,7 +298,15 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [],
+ "weather": [
+  {
+   "event": "Dense Fog Advisory",
+   "severity": "Moderate",
+   "headline": "Dense Fog Advisory issued December 31 at 10:22PM CST until January 1 at 10:00AM CST by NWS Bismarck ND",
+   "ends": "2027-01-01T10:00:00-06:00",
+   "area": "Dunn; Mercer; Oliver; Sheridan; Burleigh; Kidder; Grant; Emmons; Logan; McIntosh; Western McLean; Eastern McLean; Western Morton; Eastern Morton; Western Sioux; Eastern Sioux"
+  }
+ ],
  "rain": [
   {
    "place": "Medora",
@@ -318,7 +326,7 @@
     0.0,
     0.0,
     0.0,
-    0.402
+    0.15
    ],
    "snow": [
     0.0,
@@ -327,7 +335,7 @@
     0.0,
     0.0,
     0.0,
-    2.811
+    0.634
    ],
    "chance": [
     0,
@@ -336,10 +344,10 @@
     0,
     1,
     0,
-    58
+    41
    ],
    "past3": 0,
-   "next3": 0.4
+   "next3": 0.15
   },
   {
    "place": "North Unit / Watford City",
@@ -359,7 +367,7 @@
     0.0,
     0.0,
     0.0,
-    0.35
+    0.339
    ],
    "snow": [
     0.0,
@@ -368,7 +376,7 @@
     0.0,
     0.0,
     0.0,
-    2.425
+    0.028
    ],
    "chance": [
     0,
@@ -377,10 +385,10 @@
     0,
     1,
     1,
-    60
+    56
    ],
    "past3": 0,
-   "next3": 0.35
+   "next3": 0.34
   },
   {
    "place": "Southern grassland (Amidon)",
@@ -400,7 +408,7 @@
     0.0,
     0.0,
     0.0,
-    0.445
+    0.197
    ],
    "snow": [
     0.0,
@@ -409,19 +417,19 @@
     0.0,
     0.0,
     0.0,
-    3.087
+    0.909
    ],
    "chance": [
     0,
     0,
     0,
     0,
+    0,
     1,
-    1,
-    62
+    54
    ],
    "past3": 0,
-   "next3": 0.45
+   "next3": 0.2
   }
  ],
  "flags": {
