@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T12:42:13Z",
+ "built": "2027-01-01T18:42:11Z",
  "fire": {
   "danger": [
    {
@@ -108,7 +108,7 @@
     "camping_at": null,
     "index": 1,
     "expires": null,
-    "note": "Includes: Dodge, Halliday, Dunn Center, & Killdeer\nKilldeer also has additional ordinance"
+    "note": "Includes: Dodge, Halliday, Dunn Center, & Killdeer\r\nKilldeer also has additional ordinance"
    },
    {
     "kind": "county",
@@ -138,10 +138,10 @@
     "declared": true,
     "campfires_at": "High",
     "campfires_flag": true,
-    "camping_at": "Extreme",
+    "camping_at": "Very High",
     "index": 1,
     "expires": "2027-12-30T06:00:00Z",
-    "note": "Burn restriction includes all incorporated cities within Stark County. City of Dickinson Residents - please refer to the information at www.dickinsonfire.com for specific ordinances enacted within the City of Dickinson limits."
+    "note": "City of Dickinson - Specific ordinances applied to City of Dickinson. https://www.dickinsongov.com/fire/page/safety"
    },
    {
     "kind": "county",
@@ -168,78 +168,78 @@
    {
     "kind": "usfs",
     "name": "Medora District",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    },
    {
     "kind": "usfs",
     "name": "McKenzie District",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    },
    {
     "kind": "blm",
     "name": "Bowman",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    },
    {
     "kind": "blm",
     "name": "Stark",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    },
    {
     "kind": "blm",
     "name": "Golden Valley",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    },
    {
     "kind": "blm",
     "name": "Dunn",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    },
    {
     "kind": "blm",
     "name": "McKenzie",
-    "declared": true,
-    "campfires_at": "High",
-    "campfires_flag": true,
+    "declared": false,
+    "campfires_at": null,
+    "campfires_flag": false,
     "camping_at": null,
     "index": 1,
-    "expires": "2027-01-01T06:00:00Z",
+    "expires": null,
     "note": ""
    }
   ],
@@ -298,15 +298,7 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [
-  {
-   "event": "Dense Fog Advisory",
-   "severity": "Moderate",
-   "headline": "Dense Fog Advisory issued January 1 at 4:51AM CST until January 1 at 10:00AM CST by NWS Bismarck ND",
-   "ends": "2027-01-01T10:00:00-06:00",
-   "area": "Burke; Renville; Bottineau; Rolette; Mountrail; McHenry; Pierce; Dunn; Mercer; Oliver; Sheridan; Wells; Foster; Burleigh; Kidder; Stutsman; Grant; Emmons; Logan; La Moure; McIntosh; Dickey; Northwest Ward; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean; Western Morton; Eastern Morton; Western Sioux; Eastern Sioux"
-  }
- ],
+ "weather": [],
  "rain": [
   {
    "place": "Medora",
@@ -325,8 +317,8 @@
     0.0,
     0.0,
     0.0,
-    0.169,
-    0.008
+    0.138,
+    0.0
    ],
    "snow": [
     0.0,
@@ -334,20 +326,20 @@
     0.0,
     0.0,
     0.0,
-    1.185,
-    0.055
+    0.965,
+    0.0
    ],
    "chance": [
     0,
     0,
     0,
     1,
-    1,
-    53,
-    16
+    0,
+    55,
+    14
    ],
    "past3": 0,
-   "next3": 0.18
+   "next3": 0.14
   },
   {
    "place": "North Unit / Watford City",
@@ -366,8 +358,8 @@
     0.0,
     0.0,
     0.0,
-    0.169,
-    0.004
+    0.165,
+    0.008
    ],
    "snow": [
     0.0,
@@ -375,8 +367,8 @@
     0.0,
     0.0,
     0.0,
-    1.02,
-    0.028
+    1.157,
+    0.055
    ],
    "chance": [
     0,
@@ -384,8 +376,8 @@
     0,
     1,
     0,
-    64,
-    28
+    100,
+    20
    ],
    "past3": 0,
    "next3": 0.17
@@ -407,7 +399,7 @@
     0.0,
     0.0,
     0.0,
-    0.276,
+    0.197,
     0.0
    ],
    "snow": [
@@ -416,7 +408,7 @@
     0.0,
     0.0,
     0.0,
-    1.902,
+    1.378,
     0.0
    ],
    "chance": [
@@ -425,11 +417,11 @@
     0,
     0,
     0,
-    62,
-    15
+    55,
+    14
    ],
    "past3": 0,
-   "next3": 0.28
+   "next3": 0.2
   }
  ],
  "flags": {
