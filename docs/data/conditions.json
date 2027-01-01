@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T18:41:47Z",
+ "built": "2027-01-01T00:53:10Z",
  "fire": {
   "danger": [
    {
@@ -298,15 +298,7 @@
    "order": "01-18-07-24-01"
   }
  ],
- "weather": [
-  {
-   "event": "Special Weather Statement",
-   "severity": "Moderate",
-   "headline": "Special Weather Statement issued December 31 at 11:30AM CST by NWS Bismarck ND",
-   "ends": "2026-12-31T14:00:00-06:00",
-   "area": "Renville; Bottineau; Rolette; Williams; Mountrail; McHenry; Pierce; McKenzie; Dunn; Mercer; Oliver; Sheridan; Wells; Foster; Burleigh; Kidder; Stutsman; Northwest Ward; Central and Southern Ward/Minot Area; Western McLean; Eastern McLean"
-  }
- ],
+ "weather": [],
  "rain": [
   {
    "place": "Medora",
@@ -326,7 +318,7 @@
     0.0,
     0.0,
     0.0,
-    0.476
+    0.402
    ],
    "snow": [
     0.0,
@@ -335,19 +327,19 @@
     0.0,
     0.0,
     0.0,
-    2.866
+    2.811
    ],
    "chance": [
     0,
     0,
     0,
     0,
-    2,
+    1,
     0,
-    62
+    58
    ],
    "past3": 0,
-   "next3": 0.48
+   "next3": 0.4
   },
   {
    "place": "North Unit / Watford City",
@@ -367,7 +359,7 @@
     0.0,
     0.0,
     0.0,
-    0.433
+    0.35
    ],
    "snow": [
     0.0,
@@ -376,19 +368,19 @@
     0.0,
     0.0,
     0.0,
-    0.909
+    2.425
    ],
    "chance": [
     0,
     0,
     0,
-    1,
-    4,
     0,
-    59
+    1,
+    1,
+    60
    ],
    "past3": 0,
-   "next3": 0.43
+   "next3": 0.35
   },
   {
    "place": "Southern grassland (Amidon)",
@@ -408,7 +400,7 @@
     0.0,
     0.0,
     0.0,
-    0.638
+    0.445
    ],
    "snow": [
     0.0,
@@ -424,12 +416,12 @@
     0,
     0,
     0,
-    2,
-    0,
-    68
+    1,
+    1,
+    62
    ],
    "past3": 0,
-   "next3": 0.64
+   "next3": 0.45
   }
  ],
  "flags": {
